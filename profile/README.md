@@ -66,7 +66,7 @@ GIS · Remote Sensing · Python · Google Earth Engine · Sentinel-2 · GeoTIFF 
 
 AGRI-EYE TRIO K is an ongoing project aimed at connecting geospatial intelligence with practical agricultural decision support, including workflows suitable for areas with limited internet connectivity.
 
-**Personal GitHub:** https://github.com/Khaled8M
+**Personal GitHub:** https://github.com/Khaled8Geo
 
 ---
 
